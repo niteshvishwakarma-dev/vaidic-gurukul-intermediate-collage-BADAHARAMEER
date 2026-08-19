@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VGIC | Vaidic Gurukul Intermediate College — Maharajganj, UP</title>
+<meta name="description" content="VGIC (Vaidic Gurukul Intermediate College) — committed to quality education in a disciplined, student-friendly environment focused on academics, character, confidence and leadership.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VGIC — Vaidic Gurukul Intermediate College">
+<meta property="og:description" content="Building Knowledge, Character, Confidence and a Better Future.">
+<meta property="og:image" content="images/campus-building.jpg">
+<link rel="canonical" href="https://www.vgic-example.edu.in/">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      navy:{DEFAULT:'#0B2545',dark:'#081b34',light:'#123566'},
+      maroon:{DEFAULT:'#7A1F2B',dark:'#5e1620'},
+      gold:{DEFAULT:'#C9A227',light:'#e0c25f'},
+      paper:'#F5F6F8'
+    },
+    fontFamily:{serif:['Georgia','ui-serif','serif'],sans:['Segoe UI','system-ui','sans-serif']},
+    boxShadow:{card:'0 6px 24px -4px rgba(11,37,69,0.12)'}
+  }}
+}
+</script>
+<style>
+html{scroll-behavior:smooth;}
+body{font-family:'Segoe UI',system-ui,sans-serif;color:#1c2430;}
+.page{display:none;} .page.active{display:block;}
+.fade-up{opacity:0;transform:translateY(24px);transition:all .7s ease;}
+.fade-up.show{opacity:1;transform:translateY(0);}
+.nav-link{position:relative;cursor:pointer;}
+.nav-link.active-link{color:#C9A227!important;}
+.nav-link::after{content:'';position:absolute;left:0;bottom:-6px;height:2px;width:0;background:#C9A227;transition:width .3s;}
+.nav-link:hover::after{width:100%;}
+.aspect-photo{aspect-ratio:4/3;object-fit:cover;}
+.aspect-wide{aspect-ratio:16/9;object-fit:cover;}
+.aspect-portrait{aspect-ratio:3/4;object-fit:cover;}
+::-webkit-scrollbar{width:8px;}::-webkit-scrollbar-thumb{background:#0B2545;border-radius:4px;}
+.scale-hover{transition:transform .5s ease;}.scale-hover:hover{transform:scale(1.04);}
+input,textarea,select{outline:none;}
+input:focus,textarea:focus,select:focus{box-shadow:0 0 0 3px rgba(201,162,39,.35);}
+.tab-btn.active{background:#0B2545;color:#fff;}
+.lightbox{display:none;}
+.lightbox.open{display:flex;}
+table{border-collapse:collapse;}
+</style>
+</head>
+<body class="bg-paper">
+
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"EducationalOrganization",
+"name":"VGIC (Vaidic Gurukul Intermediate College)",
+"address":{"@type":"PostalAddress","streetAddress":"Badaharameer, Sikarpur Road","addressLocality":"Maharajganj","addressRegion":"Uttar Pradesh","addressCountry":"IN"},
+"telephone":"+91-9956508493",
+"email":"[Official Email]",
+"foundingDate":"[Established Year]"
+}
+</script>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="fixed top-0 w-full z-50 bg-navy shadow-lg">
+<div class="max-w-7xl mx-auto px-4 md:px-6">
+<div class="flex items-center justify-between h-16 md:h-20">
+<a href="#" onclick="go('home')" class="flex items-center gap-3">
+<div class="w-11 h-11 md:w-12 md:h-12 rounded-full bg-gold flex items-center justify-center font-serif font-bold text-navy text-lg border-2 border-white/30">VG</div>
+<div class="leading-tight">
+<div class="text-white font-serif font-bold text-lg md:text-xl tracking-wide">VGIC</div>
+<div class="text-gold text-[9px] md:text-xs tracking-widest uppercase">Vaidic Gurukul Intermediate College</div>
+</div>
+</a>
+<nav class="hidden lg:flex items-center gap-5 text-sm text-gray-200 font-medium">
+<a class="nav-link hover:text-gold" onclick="go('home')">Home</a>
+<a class="nav-link hover:text-gold" onclick="go('about')">About Us</a>
+<a class="nav-link hover:text-gold" onclick="go('director')">Management</a>
+<a class="nav-link hover:text-gold" onclick="go('academics')">Academics</a>
+<a class="nav-link hover:text-gold" onclick="go('faculty')">Faculty & Staff</a>
+<a class="nav-link hover:text-gold" onclick="go('campus')">Campus</a>
+<a class="nav-link hover:text-gold" onclick="go('events')">Events</a>
+<a class="nav-link hover:text-gold" onclick="go('gallery')">Gallery</a>
+<a class="nav-link hover:text-gold" onclick="go('admissions')">Admissions</a>
+<a class="nav-link hover:text-gold" onclick="go('notices')">Notices</a>
+<a class="nav-link hover:text-gold" onclick="go('portal')">Student Portal</a>
+<a class="nav-link hover:text-gold" onclick="go('contact')">Contact</a>
+</nav>
+<div class="hidden lg:flex items-center gap-3">
+<button onclick="go('admissions')" class="bg-gold hover:bg-gold-light text-navy font-semibold px-4 py-2 rounded-full text-sm shadow-card transition">Admission Enquiry</button>
+<button onclick="go('admin')" class="text-gray-300 hover:text-gold text-xs border border-white/20 px-3 py-2 rounded-full">Admin</button>
+</div>
+<button id="hamburger" class="lg:hidden text-white text-2xl" aria-label="Menu">☰</button>
+</div>
+</div>
+<div id="mobile-menu" class="hidden lg:hidden bg-navy-dark border-t border-white/10 px-4 py-3 space-y-1 text-gray-200 text-sm max-h-[80vh] overflow-y-auto">
+<a class="block py-2 border-b border-white/10" onclick="go('home')">Home</a>
+<a class="block py-2 border-b border-white/10" onclick="go('about')">About Us</a>
+<a class="block py-2 border-b border-white/10" onclick="go('director')">Management</a>
+<a class="block py-2 border-b border-white/10" onclick="go('academics')">Academics</a>
+<a class="block py-2 border-b border-white/10" onclick="go('faculty')">Faculty & Staff</a>
+<a class="block py-2 border-b border-white/10" onclick="go('campus')">Campus</a>
+<a class="block py-2 border-b border-white/10" onclick="go('events')">Events</a>
+<a class="block py-2 border-b border-white/10" onclick="go('gallery')">Gallery</a>
+<a class="block py-2 border-b border-white/10" onclick="go('admissions')">Admissions</a>
+<a class="block py-2 border-b border-white/10" onclick="go('notices')">Notices</a>
+<a class="block py-2 border-b border-white/10" onclick="go('portal')">Student Portal</a>
+<a class="block py-2 border-b border-white/10" onclick="go('contact')">Contact Us</a>
+<a class="block py-2 border-b border-white/10" onclick="go('admin')">Admin Panel</a>
+<button onclick="go('admissions')" class="w-full bg-gold text-navy font-semibold py-2 rounded-full mt-2">Admission Enquiry</button>
+</div>
+</header>
+
+<main class="pt-16 md:pt-20">
+
+<!-- ================= HOME ================= -->
+<section id="page-home" class="page active">
+<section class="relative h-[90vh] min-h-[560px] flex items-center overflow-hidden">
+<img src="images/students-assembly.jpg" alt="VGIC students gathered in campus courtyard during morning assembly wearing uniforms" class="absolute inset-0 w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/80 to-navy/40"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+<div class="max-w-2xl fade-up show">
+<span class="inline-block bg-gold/20 text-gold border border-gold/40 text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-6">Est. [Established Year] • Maharajganj, Uttar Pradesh</span>
+<h1 class="text-white font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Empowering Students Through <span class="text-gold">Quality Education</span></h1>
+<p class="text-gray-200 text-lg mt-6 max-w-xl">Building Knowledge, Character, Confidence and a Better Future.</p>
+<div class="flex flex-wrap gap-4 mt-8">
+<button onclick="go('about')" class="bg-white text-navy font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-gray-100 transition">Explore Our College</button>
+<button onclick="go('admissions')" class="bg-maroon text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-maroon-dark transition">Admission Enquiry</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="bg-navy-dark py-6">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-white">
+<div><div class="text-gold text-3xl font-bold" id="stat-students">--</div><div class="text-xs uppercase tracking-wide text-gray-300 mt-1">Students</div></div>
+<div><div class="text-gold text-3xl font-bold" id="stat-faculty">--</div><div class="text-xs uppercase tracking-wide text-gray-300 mt-1">Faculty & Staff</div></div>
+<div><div class="text-gold text-3xl font-bold" id="stat-courses">--</div><div class="text-xs uppercase tracking-wide text-gray-300 mt-1">Programs</div></div>
+<div><div class="text-gold text-3xl font-bold">[Established Year]</div><div class="text-xs uppercase tracking-wide text-gray-300 mt-1">Established</div></div>
+</div>
+</section>
+
+<section class="py-20 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+<div class="fade-up">
+<span class="text-maroon font-semibold uppercase text-sm tracking-widest">About VGIC</span>
+<h2 class="font-serif text-3xl md:text-4xl font-bold text-navy mt-3 mb-5">A Disciplined, Student-Friendly Environment</h2>
+<p class="text-gray-600 leading-relaxed text-lg">VGIC (Vaidic Gurukul Intermediate College) is committed to providing quality education in a disciplined, supportive and student-friendly environment. Our institution focuses on academic excellence along with personality development, confidence, values, leadership and overall growth of students.</p>
+<button onclick="go('about')" class="mt-6 inline-flex items-center gap-2 text-maroon font-semibold hover:gap-3 transition">Read More <span>→</span></button>
+</div>
+<div class="fade-up grid grid-cols-2 gap-4">
+<img src="images/campus-building.jpg" alt="VGIC campus building exterior with admission announcement banner" class="rounded-2xl shadow-card aspect-portrait w-full scale-hover">
+<img src="images/staff-group.jpg" alt="VGIC teaching and administrative staff group photograph in college corridor" class="rounded-2xl shadow-card aspect-portrait w-full mt-8 scale-hover">
+</div>
+</section>
+
+<!-- DIRECTOR SNAPSHOT -->
+<section class="bg-white py-20">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+<div class="fade-up relative">
+<div class="rounded-3xl overflow-hidden shadow-card border-8 border-white ring-1 ring-gray-200">
+<img src="images/director-speech.jpg" alt="Ghanshyam Dwivedi, Owner and Director of VGIC, addressing students with a microphone at a college event" class="w-full aspect-photo object-cover">
+</div>
+<div class="absolute -bottom-5 left-6 bg-maroon text-white text-xs font-semibold px-4 py-2 rounded-full shadow-lg uppercase tracking-wide">Owner / Director</div>
+</div>
+<div class="fade-up">
+<span class="text-maroon font-semibold uppercase text-sm tracking-widest">Leadership</span>
+<h2 class="font-serif text-3xl md:text-4xl font-bold text-navy mt-3 mb-2">GHANSHYAM DWIVEDI</h2>
+<p class="text-gold font-semibold mb-5">College Owner / Director</p>
+<p class="text-gray-600 leading-relaxed text-lg">With a strong commitment toward education and student development, the management of VGIC strives to create an environment where students can learn, grow and achieve their aspirations. The institution believes that education should develop not only academic knowledge but also character, confidence, discipline and leadership.</p>
+<button onclick="go('director')" class="mt-6 bg-navy text-white font-semibold px-6 py-3 rounded-full hover:bg-navy-light transition">Read Director's Message</button>
+</div>
+</div>
+</section>
+
+<!-- VISION MISSION -->
+<section class="py-20 bg-paper">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-12 fade-up">
+<span class="text-maroon font-semibold uppercase text-sm tracking-widest">Our Purpose</span>
+<h2 class="font-serif text-3xl md:text-4xl font-bold text-navy mt-3">Vision & Mission</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="fade-up bg-white rounded-2xl shadow-card p-8 border-t-4 border-gold">
+<h3 class="font-serif text-2xl font-bold text-navy mb-4">🎯 Vision</h3>
+<p class="text-gray-600 leading-relaxed">To build a strong educational foundation and prepare students to become confident, responsible, knowledgeable and successful individuals.</p>
+</div>
+<div class="fade-up bg-white rounded-2xl shadow-card p-8 border-t-4 border-maroon">
+<h3 class="font-serif text-2xl font-bold text-navy mb-4">🚀 Mission</h3>
+<p class="text-gray-600 leading-relaxed">To provide quality education, develop discipline and values, encourage practical learning, strengthen communication and leadership skills, and support students in achieving their academic and career goals.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- LATEST NOTICES -->
+<section class="py-20 max-w-7xl mx-auto px-6">
+<div class="flex items-center justify-between mb-8 fade-up">
+<h2 class="font-serif text-3xl font-bold text-navy">📌 Latest Notices</h2>
+<button onclick="go('notices')" class="text-maroon font-semibold hover:underline">View All →</button>
+</div>
+<div id="home-notices" class="grid md:grid-cols-3 gap-6"></div>
+</section>
+
+<!-- CAMPUS PREVIEW -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-12 fade-up">
+<span class="text-maroon font-semibold uppercase text-sm tracking-widest">Campus Life</span>
+<h2 class="font-serif text-3xl md:text-4xl font-bold text-navy mt-3">Our Campus & Community</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-6">
+<div class="fade-up rounded-2xl overflow-hidden shadow-card group">
+<img src="images/campus-building.jpg" alt="VGIC main academic building" class="w-full aspect-wide object-cover scale-hover">
+<div class="p-5 bg-navy text-white"><h3 class="font-semibold">Campus Building</h3></div>
+</div>
+<div class="fade-up rounded-2xl overflow-hidden shadow-card group">
+<img src="images/staff-group.jpg" alt="VGIC faculty and staff team" class="w-full aspect-wide object-cover scale-hover">
+<div class="p-5 bg-navy text-white"><h3 class="font-semibold">Our Dedicated Staff</h3></div>
+</div>
+<div class="fade-up rounded-2xl overflow-hidden shadow-card group">
+<img src="images/students-assembly.jpg" alt="VGIC students assembly and activities" class="w-full aspect-wide object-cover scale-hover">
+<div class="p-5 bg-navy text-white"><h3 class="font-semibold">Student Activities</h3></div>
+</div>
+</div>
+<div class="text-center mt-10"><button onclick="go('gallery')" class="bg-maroon text-white font-semibold px-6 py-3 rounded-full hover:bg-maroon-dark transition">View Full Gallery</button></div>
+</div>
+</section>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="page-about" class="page">
+<div class="bg-navy py-16 text-center"><h1 class="text-white font-serif text-4xl font-bold">About VGIC</h1><p class="text-gray-300 mt-2">Vaidic Gurukul Intermediate College</p></div>
+<div class="max-w-5xl mx-auto px-6 py-16 space-y-14">
+<div><h2 class="font-serif text-2xl font-bold text-navy mb-3">Introduction</h2><p class="text-gray-600 leading-relaxed">VGIC (Vaidic Gurukul Intermediate College) is committed to providing quality education in a disciplined, supportive and student-friendly environment, focusing on academic excellence, character, and holistic student development.</p></div>
+<div><h2 class="font-serif text-2xl font-bold text-navy mb-3">History / Establishment</h2><p class="text-gray-600 leading-relaxed">Established in <strong>[Established Year]</strong>, VGIC has been serving the students of Maharajganj and surrounding areas at <strong>[College Address]</strong>. Affiliation: <strong>[Affiliation Details]</strong>. Recognition: <strong>[Recognition Details]</strong>.</p></div>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="bg-paper rounded-2xl p-6 border-t-4 border-gold"><h3 class="font-serif text-xl font-bold text-navy mb-2">Vision</h3><p class="text-gray-600">To build a strong educational foundation and prepare students to become confident, responsible, knowledgeable and successful individuals.</p></div>
+<div class="bg-paper rounded-2xl p-6 border-t-4 border-maroon"><h3 class="font-serif text-xl font-bold text-navy mb-2">Mission</h3><p class="text-gray-600">To provide quality education, develop discipline and values, encourage practical learning, strengthen communication and leadership skills.</p></div>
+</div>
+<div><h2 class="font-serif text-2xl font-bold text-navy mb-3">Core Values</h2><div class="flex flex-wrap gap-3">
+<span class="bg-navy text-white px-4 py-2 rounded-full text-sm">Discipline</span>
+<span class="bg-navy text-white px-4 py-2 rounded-full text-sm">Integrity</span>
+<span class="bg-navy text-white px-4 py-2 rounded-full text-sm">Excellence</span>
+<span class="bg-navy text-white px-4 py-2 rounded-full text-sm">Respect</span>
+<span class="bg-navy text-white px-4 py-2 rounded-full text-sm">Leadership</span>
+</div></div>
+<div><h2 class="font-serif text-2xl font-bold text-navy
